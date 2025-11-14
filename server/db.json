@@ -231,24 +231,6 @@
   ],
   "clientes": [
     {
-      "id": "1a01",
-      "nome": "Maria das Graças",
-      "email": "maria@gmail.com",
-      "documento": "12345678912",
-      "tipo": "PJ",
-      "telefone": "2799999999",
-      "dataNascimento": "2025-09-09",
-      "endereco": {
-        "cep": "29149800",
-        "logradouro": "Rua Clarício Alves Ribeiro",
-        "complemento": "Sala 201",
-        "bairro": "Itanguá",
-        "cidade": "Cariacica",
-        "uf": "DF"
-      },
-      "status": "Ativo"
-    },
-    {
       "id": "1a02",
       "nome": "João Pereira",
       "email": "joao.pereira@email.com",
